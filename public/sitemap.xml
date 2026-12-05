@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc></url>
+  <url><loc>/explore/</loc></url>
+  <url><loc>/search/</loc></url>
+  <url><loc>/submit/</loc></url>
+  <url><loc>/about/</loc></url>
+  <url><loc>/category/ai-chatbots/</loc></url>
+  <url><loc>/category/automation/</loc></url>
+  <url><loc>/category/productivity/</loc></url>
+  <url><loc>/category/business/</loc></url>
+  <url><loc>/category/utilities/</loc></url>
+  <url><loc>/category/media-downloaders/</loc></url>
+  <url><loc>/category/entertainment/</loc></url>
+  <url><loc>/category/education/</loc></url>
+  <url><loc>/category/developer-tools/</loc></url>
+  <url><loc>/category/security/</loc></url>
+  <url><loc>/category/games/</loc></url>
+  <url><loc>/category/other/</loc></url>
+</urlset>

@@ -1,0 +1,6 @@
+{
+  "name": "NP BOT HUB",
+  "description": "Discover, explore, save, share, and submit verified Telegram bots across AI, automation, productivity, and developer tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
